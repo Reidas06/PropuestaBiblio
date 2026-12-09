@@ -15,4 +15,8 @@ public class MainLayoutController {
 
     @FXML
     private void abrirBiblio(){navigationManager.navegarA(ViewType.VISTA_BIBLIO);}
+    @FXML
+    private void abrirCatalogo(){navigationManager.navegarA(ViewType.VISTA_CATALOGO);}
+    @FXML
+    private void abrirAyuda(){navigationManager.navegarA(ViewType.VISTA_AYUDA);}
 }

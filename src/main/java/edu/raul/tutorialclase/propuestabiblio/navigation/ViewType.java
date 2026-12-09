@@ -1,7 +1,9 @@
 package edu.raul.tutorialclase.propuestabiblio.navigation;
 
 public enum ViewType {
-    VISTA_BIBLIO("inicio-view.fxml", "Biblioteca");
+    VISTA_BIBLIO("inicio-view.fxml", "Inicio"),
+    VISTA_CATALOGO("catalogo-view.fxml", "Catalogo"),
+    VISTA_AYUDA("ayuda-view.fxml", "Ayuda");
 
     private static final String CARPETA_VISTAS = "/edu/raul/tutorialclase/propuestabiblio/views/";
 
