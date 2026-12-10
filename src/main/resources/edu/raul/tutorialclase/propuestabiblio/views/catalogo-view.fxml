@@ -13,4 +13,6 @@
 
     <Label text="Catalogo" />
 
+    <Button text="Ir a ayuda" onAction="#abrirAyuda"/>
+
 </VBox>

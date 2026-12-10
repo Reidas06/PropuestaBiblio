@@ -13,4 +13,7 @@
 
     <Label text="Inicio" />
 
+    <Button fx:id="Catalogo" text="Abrir Catalogo" onAction="#abrirCatalogo"/>
+
+
 </VBox>

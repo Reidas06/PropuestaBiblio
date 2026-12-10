@@ -13,4 +13,6 @@
 
     <Label text="Ayuda"/>
 
+    <Button text="Volver a Inicio" onAction="#VolverInicio"/>
+
 </VBox>
